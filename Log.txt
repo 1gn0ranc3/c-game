@@ -1,0 +1,25 @@
+[KeyCommand]
+	Command type: MenuKey pressed: 1
+[KeyCommand]
+	Command type: Level selectionKey pressed: 1
+[GameStarted]
+	Height :14
+	Width: 22
+	Start position: 1 1
+[KeyCommand]
+	Command type: MoveKey pressed: s
+[KeyCommand]
+	Command type: MoveKey pressed: d
+[KeyCommand]
+	Command type: MoveKey pressed: s
+[KeyCommand]
+	Command type: MoveKey pressed: s
+[KeyCommand]
+	Command type: MoveKey pressed: d
+[KeyCommand]
+	Command type: MoveKey pressed: d
+[Lose]
+	Last cells coordinates: 
+	line:4 column:4
+[KeyCommand]
+	Command type: MenuKey pressed: 3
